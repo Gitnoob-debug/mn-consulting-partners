@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(npx create-next-app@latest mn-consulting-partners --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(rm -rf \"/c/Users/scarl/OneDrive/Desktop/MN Consulting Partners/mn-consulting-partners\")",
+      "Read(//c/tmp/**)",
+      "Bash(rm -rf mn-consulting-partners)",
+      "Bash(cp -r /tmp/mn-consulting-partners/* \"/c/Users/scarl/OneDrive/Desktop/MN Consulting Partners/\")",
+      "Bash(cp -r /tmp/mn-consulting-partners/.* \"/c/Users/scarl/OneDrive/Desktop/MN Consulting Partners/\")",
+      "Bash(cp package.json package-lock.json postcss.config.mjs tsconfig.json \"/c/Users/scarl/OneDrive/Desktop/MN Consulting Partners/\")",
+      "Bash(cp -r src public \"/c/Users/scarl/OneDrive/Desktop/MN Consulting Partners/\")",
+      "Bash(npm run:*)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
